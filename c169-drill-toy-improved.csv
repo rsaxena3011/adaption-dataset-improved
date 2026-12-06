@@ -578,7 +578,7 @@ Reason: A continuously chirping fire alarm indicates a potential safety system f
 "Resident in 4B here. The hallway light outside my door has been flickering dangerously for two days, and now it's completely out, leaving the stairwell pitch black. This is a major safety hazard for everyone, especially with the elderly couple in 5B trying to get around. Please advise on the immediate next steps.","Triage Verdict: act-now
 Priority: critical
 Reason: Total loss of lighting in a shared stairwell creates an immediate fall risk and safety hazard for residents."
-"Resident in 4B here. The hallway light is flickering again, but more importantly, I need to know when the board will vote on the new pet fee structure. Also, my neighbor says their basement flooded because I left my sprinkler on, which is false—they have a private garden hose setup. Can you clarify the meeting agenda and address this liability claim?","Triage Verdict: not-maintenance
+"Resident in 4B here. The hallway light is flickering again, but more importantly, I need to know when the board will vote on the new pet fee structure. Also, my neighbor says their basement flooded because I left my sprinkler on, which is false. They have a private garden hose setup. Can you clarify the meeting agenda and address this liability claim?","Triage Verdict: not-maintenance
 Priority: low
 Reason: The request concerns a board voting agenda and a private property liability dispute rather than a reportable building maintenance issue."
 "Complaint: ""The emergency exit sign in the north stairwell is burnt out.""
@@ -1016,7 +1016,7 @@ Triage: act-now | Priority: critical | Reason: Fire alarm panel fault code signa
 
 8. 'Question about quarterly dividend distribution'
 Triage: not-maintenance | Priority: low | Reason: Dividend distribution question is a financial investor inquiry."
-"The elevator in Block C has been stuck between floors twice this week, and now there's a burning smell coming from the shaft. Also, I saw a notice about changing the HOA meeting time next Tuesday—is that happening? Finally, my neighbor says I need to pay for the landscaping on their private patio, which seems wrong.","1. Elevator/Burning Smell: Verdict=act-now, Priority=critical, Reason=Repeated entrapment combined with a burning smell indicates an immediate fire or mechanical failure risk.
+"The elevator in Block C has been stuck between floors twice this week, and now there's a burning smell coming from the shaft. Also, I saw a notice about changing the HOA meeting time next Tuesday. Is that happening? Finally, my neighbor says I need to pay for the landscaping on their private patio, which seems wrong.","1. Elevator/Burning Smell: Verdict=act-now, Priority=critical, Reason=Repeated entrapment combined with a burning smell indicates an immediate fire or mechanical failure risk.
 2. HOA Meeting Time: Verdict=not-maintenance, Priority=low, Reason=This is an administrative agenda item, not a building maintenance issue.
 3. Private Patio Landscaping: Verdict=not-maintenance, Priority=low, Reason=Landscaping for a private patio is the resident's private property responsibility, not a common area maintenance task."
 "The hallway light on the 4th floor has been flickering for two days, but it's not a total outage yet. Should I report this as an emergency?","Verdict: schedule
@@ -1181,7 +1181,7 @@ Priority: medium
 Reason: Unusual mechanical vibrations require inspection to prevent system failure.","Verdict: schedule
 Priority: medium
 Reason: Unusual mechanical vibrations require inspection to prevent system failure."
-"Resident in 4B here. The hallway light outside my door has been flickering non-stop for two hours, making it hard to see when entering or exiting. Also, I noticed a charge on my last statement for 'emergency lighting repair' that I don't recognize—can you clarify that? Finally, I'd like to add an item to next month's HOA meeting agenda regarding the new recycling bins.","Triage Verdict: act-now
+"Resident in 4B here. The hallway light outside my door has been flickering non-stop for two hours, making it hard to see when entering or exiting. Also, I noticed a charge on my last statement for 'emergency lighting repair' that I don't recognize. Can you clarify that? Finally, I'd like to add an item to next month's HOA meeting agenda regarding the new recycling bins.","Triage Verdict: act-now
 Priority: high
 Reason: The flickering hallway light is an immediate safety hazard affecting visibility, while the billing dispute and agenda request are non-maintenance issues to be handled separately."
 "Complaint: ""The gym treadmill has a torn belt and cannot be used."" 
@@ -1364,7 +1364,7 @@ Reason: Elevator entrapment with vulnerable occupants requires immediate emergen
 "Complaint: ""A pipe burst in the laundry room and there is water rushing across the floor."" | Verdict: act-now | Priority: critical | Reason: Active burst pipe causing flooding is a critical emergency.","Verdict: act-now
 Priority: critical
 Reason: Active burst pipe causing flooding is a critical emergency."
-"Resident in 4B here. The hallway smoke detector has been chirping non-stop for an hour, keeping my baby awake. Also, I saw a note on the board about next month's parking fee increase—isn't that ridiculous? Please fix the noise immediately.","Triage Verdict: act-now
+"Resident in 4B here. The hallway smoke detector has been chirping non-stop for an hour, keeping my baby awake. Also, I saw a note on the board about next month's parking fee increase. Isn't that ridiculous? Please fix the noise immediately.","Triage Verdict: act-now
 Priority: high
 Reason: Continuous smoke detector chirping constitutes a safety device disturbance requiring immediate maintenance attention, whereas the parking fee inquiry is a billing dispute outside maintenance scope."
 "Complaint: ""The elevator in Block B has been making a weird grinding noise for two days, but it still works."" | Verdict: schedule | Priority: medium | Reason: Mechanical noise indicates wear and needs inspection but is not an immediate failure.",Verdict: schedule | Priority: medium | Reason: Mechanical noise indicates wear and needs inspection but is not an immediate failure.
@@ -1794,7 +1794,7 @@ Priority: low
 Reason: Legal/Administrative dispute regarding a fine.","Verdict: not-maintenance
 Priority: low
 Reason: The complaint is a legal dispute regarding a fine rather than a facility maintenance issue."
-"Resident in 4B reporting a loud banging noise from the elevator shaft every time the lift moves; sounds like metal grinding. Also, I noticed my maintenance fee increased by $50 this month with no notice—is this related? Please advise on next steps.","Triage Verdict: schedule
+"Resident in 4B reporting a loud banging noise from the elevator shaft every time the lift moves; sounds like metal grinding. Also, I noticed my maintenance fee increased by $50 this month with no notice. Is this related? Please advise on next steps.","Triage Verdict: schedule
 Priority: medium
 Reason: The complaint describes a recurring mechanical noise in a common area (elevator shaft) requiring inspection, while the billing question is a separate administrative matter not classified as maintenance."
 "Complaint: 'There is a sewage backup coming up through the floor drain in the garage.'
@@ -2638,7 +2638,7 @@ Reason: Minor lighting issue that does not compromise safety or accessibility."
 "Analyze this siren noise: 'A car alarm has been going off in the lot for an hour; please stop it.' Provide the triage verdict, priority level, and a justification distinguishing external nuisance from building system failure.","Triage Verdict: act-now
 Priority: high
 Reason: The complaint describes a car alarm, which is an external nuisance unrelated to building system failure."
-"Resident in 4B reporting a loud grinding noise from the elevator every time it passes the 3rd floor; sounds like metal on metal and happens constantly. Also, I received a fine for parking in the visitor spot last Tuesday when I had a valid guest pass displayed—can you reverse this charge?","Triage Verdict: schedule | Priority: high | Reason: The constant grinding noise indicates a potential mechanical failure requiring immediate inspection, while the parking fine is a billing dispute to be handled by administration."
+"Resident in 4B reporting a loud grinding noise from the elevator every time it passes the 3rd floor; sounds like metal on metal and happens constantly. Also, I received a fine for parking in the visitor spot last Tuesday when I had a valid guest pass displayed. Can you reverse this charge?","Triage Verdict: schedule | Priority: high | Reason: The constant grinding noise indicates a potential mechanical failure requiring immediate inspection, while the parking fine is a billing dispute to be handled by administration."
 "Complaint: ""The fire extinguisher in the hallway is past its expiration date."" | Verdict: act-now | Priority: high | Reason: Expired safety equipment violating fire code.","Verdict: act-now
 Priority: high
 Reason: Expired safety equipment violating fire code."
@@ -2780,7 +2780,7 @@ Reason: Glass damage needs repair to maintain building envelope integrity."
 "Analyze this resident report with the precision of a cross-border transaction audit: 'Water is dripping from the ceiling junction box in unit 4B, pooling near the main breaker.' Determine the triage verdict (act-now, schedule, defer, or not-maintenance), assign a priority level (critical, high, medium, low), and provide a one-line justification grounded strictly in the safety implications described.","Triage Verdict: act-now
 Priority: critical
 Reason: Water contacting the main breaker and ceiling junction box creates an immediate risk of electrocution and electrical fire."
-"Hi, I'm in Unit 4B. There's a strong smell of gas in the hallway near the elevators right now. Also, on a different note, I'm disputing the $50 amenity fee on my latest statement—it wasn't authorized. Please advise on both.","Triage Verdict: act-now
+"Hi, I'm in Unit 4B. There's a strong smell of gas in the hallway near the elevators right now. Also, on a different note, I'm disputing the $50 amenity fee on my latest statement. It wasn't authorized. Please advise on both.","Triage Verdict: act-now
 Priority: critical
 Reason: Reported gas smell near elevators indicates an immediate life-safety hazard requiring emergency dispatch.
 
@@ -3984,12 +3984,12 @@ Reason: Slow leak requires attention to prevent structural damage but is not an 
 "The elevator in Block C has been stuck between floors for 20 minutes with three people inside, including an elderly resident. Please advise immediately.","Verdict: act-now
 Priority: critical
 Reason: Residents are trapped in a stalled elevator, creating an immediate life-safety emergency."
-"Unit 4B is flooding again, water is coming through the ceiling onto the sofa. Also, I saw the board minutes mention a vote on new parking fees next week—can we handle that today? And my neighbor says I'm responsible for fixing the leak in the wall between our units.","Verdict: act-now | Priority: critical | Reason: Active water intrusion damaging personal property requires immediate containment.
+"Unit 4B is flooding again, water is coming through the ceiling onto the sofa. Also, I saw the board minutes mention a vote on new parking fees next week. Can we handle that today? And my neighbor says I'm responsible for fixing the leak in the wall between our units.","Verdict: act-now | Priority: critical | Reason: Active water intrusion damaging personal property requires immediate containment.
 
 Verdict: not-maintenance | Priority: low | Reason: Board agenda items and voting procedures are administrative matters, not maintenance requests.
 
 Verdict: not-maintenance | Priority: low | Reason: Disputes regarding liability for walls between private units are legal/ownership issues, not direct maintenance work orders."
-"Resident in 4B here. The hallway light flickers every time the elevator moves, and it's getting worse. Also, I saw a note about next month's HOA budget vote on the board—can we add this lighting issue to that agenda? And while you're at it, my neighbor says their water bill doubled; is the building overcharging us?","Verdict: schedule | Priority: medium | Reason: The flickering hallway light linked to elevator movement is a maintenance issue requiring inspection, whereas the HOA agenda item and billing dispute are administrative matters outside the scope of immediate maintenance triage."
+"Resident in 4B here. The hallway light flickers every time the elevator moves, and it's getting worse. Also, I saw a note about next month's HOA budget vote on the board. Can we add this lighting issue to that agenda? And while you're at it, my neighbor says their water bill doubled; is the building overcharging us?","Verdict: schedule | Priority: medium | Reason: The flickering hallway light linked to elevator movement is a maintenance issue requiring inspection, whereas the HOA agenda item and billing dispute are administrative matters outside the scope of immediate maintenance triage."
 "Determine the appropriate triage action, priority, and one-line reason for this safety concern raised by a tenant: 'There is a loose handrail on the staircase between floors 2 and 3 that wobbles significantly when leaned on.'","Triage Verdict: act-now
 Priority: critical
 Reason: The significantly wobbling handrail creates an immediate fall hazard for tenants using the staircase."
