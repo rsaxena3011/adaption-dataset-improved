@@ -1,25 +1,25 @@
-# Adaption Dataset Challenge — Improved Dataset (C169 Drill Toy)
+# Adaption Dataset Challenge: Improved Dataset (C169 Drill Toy)
 
-Entry for the **Adaption Dataset Challenge** (Hackyard Technologies Pvt Limited, via Unstop), Round 2 — Project Submission.
+Entry for the **Adaption Dataset Challenge** (Hackyard Technologies Pvt Limited, via Unstop), Round 2: Project Submission.
 
 ## What this is
 
 An improved version of a 1,000-row instruction-response dataset for **triaging residential building maintenance complaints**. Each row pairs a complaint scenario (prompt) with a structured triage answer (completion): a verdict (`schedule` / `act-now` / etc.), a priority (`low` / `medium` / `high`), and a one-line justification.
 
-File: [`c169-drill-toy-improved.csv`](c169-drill-toy-improved.csv) — 1,000 data rows, 2 columns:
+File: [`c169-drill-toy-improved.csv`](c169-drill-toy-improved.csv), 1,000 data rows, 2 columns:
 
 | Column | Contents |
 | --- | --- |
 | `enhanced_prompt` | The complaint scenario, phrased as a triage instruction |
 | `enhanced_completion` | The structured triage answer: verdict, priority, reason |
 
-## Approach — what was improved and how
+## Approach: what was improved and how
 
 1. **Base dataset:** 1,000 instruction-response pairs for building-maintenance complaint triage, created on Adaption.
 2. **Improvement run:** Adaption's **Adaptive Data** data-quality improvement run ("C169 drill toy 1000 rows", dataset ID `6491b27d-6309-47e3-8f0c-a6f3f54e04b3`), run on the author's own Adaption account (Free plan).
 3. **Export:** the improved dataset was exported from Adaption as CSV with the `enhanced_prompt` / `enhanced_completion` columns and published here unchanged.
 
-The intended use case: an assistant that helps building staff or residents triage maintenance complaints quickly and consistently — decide whether something needs action now or can be scheduled, at what priority, and why.
+The intended use case: an assistant that helps building staff or residents triage maintenance complaints quickly and consistently: decide whether something needs action now or can be scheduled, at what priority, and why.
 
 ## Data source and licence
 
@@ -33,7 +33,7 @@ The intended use case: an assistant that helps building staff or residents triag
 
 ## Honest limitations
 
-- The platform did not expose the original (pre-improvement) dataset for export, and no before-score is available, so the before/after comparison above is on the evaluated subset only — it is not a full row-by-row before/after diff.
+- The platform did not expose the original (pre-improvement) dataset for export, and no before-score is available, so the before/after comparison above is on the evaluated subset only, it is not a full row-by-row before/after diff.
 - The dataset is synthetic (Adaption-Invented), not drawn from real maintenance complaints, so its quality as judged against real-world data is unproven.
 - No model was trained with AutoScientist for this entry; the evaluation figures are the dataset-evaluation evidence from the platform.
 
@@ -56,4 +56,4 @@ The intended use case: an assistant that helps building staff or residents triag
 
 ## Team
 
-Solo — **rsaxena3011** (Ratnesh Saxena, rsaxena3011@gmail.com).
+Solo: **rsaxena3011** (Ratnesh Saxena, rsaxena3011@gmail.com).
